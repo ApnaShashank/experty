@@ -24,6 +24,7 @@ No build step — read the Markdown/content files directly, or open any HTML fil
 
 - `.gitignore`
 - `DEPLOYMENT.md`
+- `README.md`
 - `backend/`
 - `frontend/`
 - `render.yaml`
